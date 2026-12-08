@@ -2,6 +2,24 @@
 
 This is a small FastAPI app for finding entry-level jobs in the sample dataset provided for the Beep Engineering Hiring Assessment (Backend Track). You can browse the full fresher feed or narrow it down by city and job title.
 
+## Live Deployment
+
+The backend is deployed on Vercel and can be accessed without any local setup.
+
+- **Production API:** [Live Backend](https://beep-job-feed-backend-gamma.vercel.app/)
+- **Swagger Documentation:** [Interactive API Docs](https://beep-job-feed-backend-gamma.vercel.app/docs)
+- **All Fresher Jobs:** [View Jobs](https://beep-job-feed-backend-gamma.vercel.app/jobs)
+- **Assignment Endpoint:** [Search Pune Analyst Jobs](https://beep-job-feed-backend-gamma.vercel.app/jobs?city=Pune&q=analyst)
+
+### Production API Example
+
+```bash
+curl "https://beep-job-feed-backend-gamma.vercel.app/jobs?city=Pune&q=analyst"
+```
+
+The API supports case-insensitive city and role filtering, fresher eligibility filtering, duplicate detection and newest-first sorting.
+
+
 ## Run it locally
 
 From the project directory, create a virtual environment, install the dependencies, and start the server.
